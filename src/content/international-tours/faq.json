@@ -90,11 +90,11 @@
       "faqs": [
         {
           "question": "How do I book an international package with iWay Tourism?",
-          "answer": "Three options: (1) Fill out the enquiry form on our Contact page or on any international package page — we respond within 2 hours during business hours. (2) Call us directly at Contact: +91 9444992806. (3) WhatsApp us at REPLACE:+91-XXXXXXXXXX with your preferred destination, travel dates, group size, and budget range. We send a detailed itinerary and quote within 24 hours. After review and any customisations, confirm with the required advance payment."
+          "answer": "Three options: (1) Fill out the enquiry form on our Contact page or on any international package page — we respond within 2 hours during business hours. (2) Call us directly at +91 9444992806. (3) WhatsApp us at +91 9444992806 with your preferred destination, travel dates, group size, and budget range. We send a detailed itinerary and quote within 24 hours. After review and any customisations, confirm with the required advance payment."
         },
         {
           "question": "What is the advance payment required?",
-          "answer": "REPLACE:Advance payment structure. Example: 'International packages require a REPLACE:XX% advance at the time of booking confirmation. The remaining balance is due REPLACE:XX days before the departure date. Advance payments secure your flight booking and hotel reservation. Payment can be made via bank transfer, UPI, or at our Marthandam office.'"
+          "answer": "An advance payment is required to confirm your booking and secure your flights and hotels. The amount depends on the destination, airline, and hotels, so your written quotation states the advance, the remaining balance, and the date the balance is due."
         },
         {
           "question": "How far in advance should I book an international trip?",
@@ -102,7 +102,7 @@
         },
         {
           "question": "What is your cancellation policy for international packages?",
-          "answer": "REPLACE:Cancellation policy for international packages. Example: 'More than 30 days before departure: full refund minus processing fee of ₹X,XXX. 15–30 days: 50% of package cost retained. Less than 15 days: non-refundable. Flight tickets are subject to airline-specific cancellation policies and may carry separate penalties. Full details are in our Terms of Service.'"
+          "answer": "Cancellation charges depend on how close to departure you cancel and on the terms of the airlines, hotels, and visa services already booked for you. The charges for your trip are set out in your quotation before you pay the advance. Flight tickets are subject to airline-specific cancellation policies and may carry separate penalties. Full details are in our Terms of Service."
         }
       ]
     },

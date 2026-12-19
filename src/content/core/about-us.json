@@ -1,7 +1,7 @@
 {
   "pageType": "about",
   "seo": {
-    "title": "About iWay Tourism — Travel Experts Rooted in Marthandam Since REPLACE:YYYY",
+    "title": "About iWay Tourism — Travel Experts Rooted in Marthandam",
     "description": "Meet the team behind iWay Tourism. Based in Marthandam, we serve Kanyakumari and Trivandrum with local fleet rentals, curated regional tours, and international holiday packages.",
     "ogImage": "/images/hero/about-og.webp"
   },
@@ -14,9 +14,9 @@
   "story": {
     "heading": "How iWay Tourism Began",
     "paragraphs": [
-      "REPLACE:Origin story paragraph 1 — what prompted the founding, the gap the founder saw in the Marthandam–Nagercoil travel market, and the personal connection to the region.",
-      "REPLACE:Growth paragraph 2 — how the agency expanded from local cab services into curated regional tours and eventually international packages. Mention specific milestones: first international group dispatched, fleet expansion, partnerships with airlines or hotels.",
-      "REPLACE:Present-day paragraph 3 — current scale of operations, number of travellers served, cities covered, and the core philosophy: every trip is planned by someone who has either driven the route or walked the destination personally."
+      "iWay Tourism was founded in Marthandam by Staalin Prakash G S. Marthandam sits between Nagercoil and Trivandrum, close to the Tamil Nadu–Kerala border, and that location shapes how we work: the temples, beaches, and waterfalls of Kanyakumari district are on one side of us, and Trivandrum International Airport is about 75 km away on the other.",
+      "Today the agency brings three services together under one roof. We rent vehicles with drivers, from the seven-seat Toyota Innova Crysta to 26-seater mini buses. We run local tours across Kanyakumari and Trivandrum. And we plan international holidays to destinations such as Singapore, Malaysia, Bali, Vietnam, Sri Lanka, Dubai, and Thailand, with visa assistance and flights coordinated from Trivandrum.",
+      "We are still a locally owned agency. When you contact us, you speak to the team in Marthandam, and one coordinator looks after your trip from the first enquiry to the final drop. If you are nearby, visit our office opposite Jacobs Heart Speciality Hospital at Kuzhithurai Junction."
     ]
   },
   "serviceArea": {
@@ -38,21 +38,21 @@
       {
         "name": "Staalin Prakash G S",
         "role": "Founder & Managing Director",
-        "bio": "REPLACE:2–3 sentences. Years of experience, personal travel background, role in day-to-day operations, specialization (e.g., international package design, fleet management).",
+        "bio": "Staalin founded iWay Tourism and leads the agency from its Marthandam office. As Managing Director, Staalin oversees all three sides of the business: local tours, fleet rentals, and international holiday packages.",
         "image": "/images/team/staalin-prakash.webp",
         "imageAlt": "Staalin Prakash G S, Founder of iWay Tourism"
       },
       {
         "name": "Maria Glatson G",
         "role": "Senior Travel Consultant",
-        "bio": "REPLACE:2–3 sentences. Focus area (e.g., Southeast Asia packages, visa processing, corporate group coordination). Mention destinations personally visited.",
+        "bio": "Maria helps travellers choose a destination, plan the itinerary, and prepare for the trip. Contact Maria about international packages, visa guidance, and flights from Trivandrum (TRV).",
         "image": "/images/team/maria-glatson.webp",
         "imageAlt": "Maria Glatson G, Senior Travel Consultant at iWay Tourism"
       },
       {
         "name": "Bismi Saigh S",
         "role": "Fleet & Operations Manager",
-        "bio": "REPLACE:2–3 sentences. Responsible for fleet scheduling, driver assignments, vehicle maintenance. Local expertise across Kanyakumari and Trivandrum routes.",
+        "bio": "Bismi manages the iWay Tourism fleet and daily operations, from vehicle scheduling to driver assignments. That covers airport transfers, sightseeing trips, and group transport across the Kanyakumari and Trivandrum districts.",
         "image": "/images/team/bismi-saigh.webp",
         "imageAlt": "Bismi Saigh S, Fleet & Operations Manager at iWay Tourism"
       }

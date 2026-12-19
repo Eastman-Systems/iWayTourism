@@ -258,6 +258,7 @@ const contactSchema = z.object({
   }),
   mapEmbed: z.object({
     src: z.string(),
+    link: z.string().optional(),
     title: z.string(),
   }),
   team: z.object({

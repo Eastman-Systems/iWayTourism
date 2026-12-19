@@ -294,7 +294,7 @@ npm run build && firebase deploy --only hosting
 
 2. **Remaining tour spoke pages need itinerary stop images** — 8 local + 10 international tour pages. Each page's JSON has `image` fields in each stop entry pointing to `public/images/local/` or `public/images/destinations/`. Images need to be sourced and added.
 
-3. **Fill `REPLACE:` markers** — run `grep -r "REPLACE:" src/content/` to see all remaining placeholders (address, WhatsApp number, operating hours, team bios, social media URLs, etc.). These are real business data the client must supply.
+3. **Client to confirm the placeholder replacements (2026-12-19)** — all `REPLACE:` markers in `src/content/` are filled. `REVIEW-placeholders.md` lists what the client still has to confirm. Client reviews are empty on purpose: the homepage and Reviews sections stay hidden until real ones are added. Never invent reviews. Remaining markers are config only: GA4 ID (`BaseLayout.astro`), Gmail fallbacks (`functions/src/index.ts`), CI project ID (`deploy.yml`).
 
 4. **Firebase Blaze plan** — Spark plan blocks Cloud Functions (Cloud Build API). Upgrade project to Blaze to enable `firebase deploy --only functions` and the Gmail SMTP contact form.
 

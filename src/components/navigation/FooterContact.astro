@@ -13,11 +13,11 @@ const { business, address } = commonData;
       <span class="block">Kuzhithurai Junction,</span>
     </p>
     <p>{address.addressLocality}, {address.addressRegion} {address.postalCode}</p>
-    <a href={`tel:${business.phone}`} class="transition-colors hover:text-amber-400">
-      {business.phone}
+    <a href={`tel:${business.phone.replace(/[^0-9+]/g, '')}`} class="transition-colors hover:text-amber-400">
+      Contact: {business.phone}
     </a>
     <a href={`mailto:${business.email}`} class="transition-colors hover:text-amber-400">
-      {business.email}
+      Email: {business.email}
     </a>
   </address>
 </div>

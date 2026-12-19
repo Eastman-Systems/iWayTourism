@@ -34,8 +34,8 @@ const businessSchema = buildLocalBusinessSchema({
           <address class="mt-4 flex flex-col gap-3 text-sm not-italic text-slate-600">
             <p>{nap.address}</p>
             <p>{nap.addressLocality}, {nap.addressRegion} {nap.postalCode}</p>
-            <a href={`tel:${nap.phone}`} class="font-medium text-primary hover:underline">{nap.phone}</a>
-            <a href={`mailto:${nap.email}`} class="text-primary hover:underline">{nap.email}</a>
+            <a href={`tel:${nap.phone.replace(/[^0-9+]/g, '')}`} class="font-medium text-primary hover:underline">Contact: {nap.phone}</a>
+            <a href={`mailto:${nap.email}`} class="text-primary hover:underline">Email: {nap.email}</a>
             {nap.whatsapp && (
               <a href={`https://wa.me/${nap.whatsapp.replace(/[^0-9]/g, '')}`} class="text-primary hover:underline">
                 WhatsApp: {nap.whatsapp}
@@ -69,6 +69,16 @@ const businessSchema = buildLocalBusinessSchema({
             class="aspect-video w-full rounded-xl border-0"
             allowfullscreen
           ></iframe>
+          {mapEmbed.link && (
+            <a
+              href={mapEmbed.link}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-3 inline-block text-sm font-medium text-primary hover:underline"
+            >
+              Open in Google Maps
+            </a>
+          )}
         </section>
       </div>
 

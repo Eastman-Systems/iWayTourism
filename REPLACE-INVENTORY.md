@@ -1,5 +1,7 @@
 # REPLACE Marker Inventory — iWay Tourism Content Files
 
+> **2026-12-19:** every marker below has been filled or removed. See `REVIEW-placeholders.md` for values that still need confirming.
+
 Every `REPLACE:` marker in the content JSON files represents real business data that only the client/owner can provide. Fill these before production deployment. Claude Code should render them as-is during development — do not substitute placeholder values.
 
 **Total markers: ~65**

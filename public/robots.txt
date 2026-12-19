@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: REPLACE:https://iwaytourism.com/sitemap-index.xml
