@@ -1,6 +1,6 @@
 # Review: placeholder text replaced (2026-12-19)
 
-Branch: `content/fill-placeholders`. Not deployed yet.
+Branch: `content/fill-placeholders`. Deployed to https://iway-tourism.web.app on 2026-12-19 (hosting only, from commit 5e5c323). The same paths below work on the live site.
 
 ## Start the site
 
