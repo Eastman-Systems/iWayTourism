@@ -5,7 +5,7 @@
     "@context": "https://schema.org",
     "@type": "TravelAgency",
     "name": "iWay Tourism",
-    "image": "{{siteUrl}}/images/logo.svg",
+    "image": "{{siteUrl}}/images/iway-tourism-logo.png",
     "url": "{{siteUrl}}",
     "telephone": "{{phone}}",
     "email": "{{email}}",

@@ -8,7 +8,7 @@
   "hero": {
     "heading": "Reliable Fleet Rentals Across Kanyakumari & Trivandrum",
     "subheading": "Airport pickups from TRV, full-day local sightseeing, multi-day outstation trips, and wedding transport — maintained vehicles with experienced local drivers.",
-    "image": "/images/hero/fleet-hero.webp",
+    "image": "/images/hero/fleet-hero-compressed.webp",
     "imageAlt": "Row of iWay Tourism vehicles including Innova Crysta, Force Urbania, and mini bus parked at the Marthandam depot"
   },
   "quickAnswer": {
@@ -29,7 +29,7 @@
         "Experienced driver familiar with Kanyakumari–Trivandrum routes"
       ],
       "idealFor": "Families of 4–6, airport transfers from Trivandrum (TRV), couple or small-group sightseeing, and corporate travel.",
-      "priceNote": "REPLACE:Starting from ₹X,XXX/day for local use. Contact us for outstation and multi-day rates."
+      "priceNote": "Price on request. Contact us for local, outstation, and multi-day rates."
     },
     {
       "name": "Force Urbania",
@@ -44,7 +44,7 @@
         "Spacious luggage compartment and overhead racks"
       ],
       "idealFor": "Premium group travel for 10–15 passengers, corporate outings, wedding guest shuttles, and multi-day outstation circuits across Kanyakumari and Trivandrum.",
-      "priceNote": "REPLACE:Starting from ₹X,XXX/day. Includes driver, fuel for local limits, and tolls."
+      "priceNote": "Price on request. Quotes include the driver, fuel within the agreed km limit, and tolls."
     },
     {
       "name": "14-Seater Tempo Traveller",
@@ -59,7 +59,7 @@
         "First-aid kit and fire extinguisher on board"
       ],
       "idealFor": "Wedding guest transport, multi-day pilgrimage tours (Suchindram, Nagaraja, Bhagavathy Amman Temple circuit), and school or college group outings.",
-      "priceNote": "REPLACE:Starting from ₹X,XXX/day. Multi-day and outstation rates available on request."
+      "priceNote": "Price on request, including multi-day and outstation rates."
     },
     {
       "name": "17-Seater Tempo Traveller",
@@ -74,7 +74,7 @@
         "Experienced drivers for hill routes and outstation journeys"
       ],
       "idealFor": "Large family reunions, corporate team outings, Trivandrum–Kanyakumari multi-day circuits, and wedding logistics requiring larger group capacity.",
-      "priceNote": "REPLACE:Starting from ₹X,XXX/day. Contact for availability and custom itinerary pricing."
+      "priceNote": "Price on request. Contact us for availability and custom itinerary pricing."
     },
     {
       "name": "26-Seater Mini Bus",
@@ -89,7 +89,7 @@
         "Spacious under-floor luggage compartment"
       ],
       "idealFor": "Corporate events, large wedding parties, institutional field trips, and community group pilgrimages across Tamil Nadu and Kerala.",
-      "priceNote": "REPLACE:Starting from ₹XX,XXX/day. Includes driver and fuel within agreed limits."
+      "priceNote": "Price on request. Quotes include the driver and fuel within the agreed km limit."
     }
   ],
   "bookingProcess": {

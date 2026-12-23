@@ -251,7 +251,7 @@ firebase functions:config:set gmail.user="address@gmail.com" gmail.password="app
 | Remote | `git@github.com:Eastman-Systems/iWayTourism.git` |
 | Branch | `main` |
 | Local path | `/Users/unkn0wn/workspace/source_codes/2026/iWay/iway-tourism` |
-| Live URL | `https://iway-tourism.web.app` |
+| Live URL | `https://iwaytourism.com` (main address; `https://iway-tourism.web.app` serves the same pages) |
 | Firebase project ID | `iway-tourism` |
 | Dev server | `npm run dev -- --port 4399` (port 4321 occupied by another project) |
 | SSH key for GitHub | `~/.ssh/eastman-github` (ED25519, no passphrase) |
@@ -294,7 +294,7 @@ npm run build && firebase deploy --only hosting
 
 2. **Remaining tour spoke pages need itinerary stop images** — 8 local + 10 international tour pages. Each page's JSON has `image` fields in each stop entry pointing to `public/images/local/` or `public/images/destinations/`. Images need to be sourced and added.
 
-3. **Fill `REPLACE:` markers** — run `grep -r "REPLACE:" src/content/` to see all remaining placeholders (address, WhatsApp number, operating hours, team bios, social media URLs, etc.). These are real business data the client must supply.
+3. **Client to confirm the placeholder replacements (2026-12-19)** — all `REPLACE:` markers in `src/content/` are filled. `REVIEW-placeholders.md` lists what the client still has to confirm. Client reviews are empty on purpose: the homepage and Reviews sections stay hidden until real ones are added. Never invent reviews. Remaining markers are config only: GA4 ID (`BaseLayout.astro`), Gmail fallbacks (`functions/src/index.ts`), CI project ID (`deploy.yml`).
 
 4. **Firebase Blaze plan** — Spark plan blocks Cloud Functions (Cloud Build API). Upgrade project to Blaze to enable `firebase deploy --only functions` and the Gmail SMTP contact form.
 
@@ -314,6 +314,16 @@ npm run build && firebase deploy --only hosting
 | Team portraits | `public/images/team/` | WebP | 800×1067 (3:4) |
 | Local stop images | `public/images/local/` | JPG | original (do not resize) |
 | Destination thumbnails | `public/images/destinations/` | WebP | various |
+
+### Finished job: SEO and speed fixes (2026-12-23)
+User approved: "yes, make the remaining fixes and deploy to production". Branch `content/fill-placeholders`, PR 1.
+- [x] Bali, Dubai, Thailand, Singapore-Malaysia: prices in titles and descriptions match the page
+- [x] Five hero photos (about, contact, fleet, reviews, budget calculator) compressed, new file names
+- [x] Full-size staff PNGs moved from `public/images/team/` to `originals/team/` (git-ignored, only copies: never delete)
+- [x] Structured-data logo and web manifest names fixed
+- [x] `public/llms.txt` added
+- [x] Checked, deployed (hosting only, account support@eastmansystems.com) and verified live from f52b86d
+- Left over: CI Lighthouse still fails narrowly on LCP (contact 2.6s, about 3.2s, fleet 3.4s; limit 2.5s) and on the 404 page (accessibility 0.93, performance 0.85). YouTube and Google links are dead; the client must supply them.
 
 ### Recent commits
 ```

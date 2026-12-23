@@ -5,33 +5,60 @@ import SchemaBlock from '../components/schema/SchemaBlock.astro';
 import TestimonialCard from '../components/content/TestimonialCard.astro';
 import { getEntry } from 'astro:content';
 import { buildAggregateRatingSchema } from '../utils/schema-builder';
+import commonData from '../content/common.json';
 
 const entry = await getEntry('core', 'reviews');
 if (!entry || entry.data.pageType !== 'reviews') throw new Error('Missing content: core/reviews.json');
 const { seo, hero, aggregateRating, testimonials } = entry.data;
 
+const { business } = commonData;
+
+// Rating and review markup only appear once real client reviews exist in reviews.json.
+const hasReviews: boolean = testimonials.length > 0 && aggregateRating.reviewCount > 0;
 const ratingSchema = buildAggregateRatingSchema(aggregateRating);
 ---
 
 <BaseLayout seo={seo}>
-  <SchemaBlock schema={ratingSchema} />
+  {hasReviews && <SchemaBlock schema={ratingSchema} />}
 
   <HeroSection heading={hero.heading} subheading={hero.subheading} image={hero.image} imageAlt={hero.imageAlt} />
 
   <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-    <!-- Aggregate Rating -->
-    <div class="mb-12 text-center">
-      <p class="text-5xl font-bold text-primary">{aggregateRating.ratingValue}</p>
-      <p class="mt-1 text-sm text-slate-500">
-        out of {aggregateRating.bestRating} · {aggregateRating.reviewCount} reviews
-      </p>
-    </div>
+    {hasReviews ? (
+      <>
+        <!-- Aggregate Rating -->
+        <div class="mb-12 text-center">
+          <p class="text-5xl font-bold text-primary">{aggregateRating.ratingValue}</p>
+          <p class="mt-1 text-sm text-slate-500">
+            out of {aggregateRating.bestRating} · {aggregateRating.reviewCount} reviews
+          </p>
+        </div>
 
-    <!-- Testimonials Grid -->
-    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-      {testimonials.map((testimonial) => (
-        <TestimonialCard {...testimonial} />
-      ))}
-    </div>
+        <!-- Testimonials Grid -->
+        <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {testimonials.map((testimonial) => (
+            <TestimonialCard {...testimonial} />
+          ))}
+        </div>
+      </>
+    ) : (
+      <section class="mx-auto max-w-2xl text-center">
+        <h2 class="font-heading text-2xl font-semibold text-slate-900">Travelled with us? Tell us how it went.</h2>
+        <p class="mt-4 leading-relaxed text-slate-600">
+          We are collecting reviews from our travellers and will publish them here. Send us yours on WhatsApp or by email.
+        </p>
+        <div class="mt-6 flex flex-col items-center justify-center gap-4 sm:flex-row">
+          <a
+            href={`https://wa.me/${business.whatsapp.replace(/[^0-9]/g, '')}`}
+            class="inline-block rounded-lg bg-amber-500 px-6 py-3 text-sm font-semibold text-slate-900 transition-colors hover:bg-amber-400"
+          >
+            Review us on WhatsApp
+          </a>
+          <a href={`mailto:${business.email}`} class="text-sm font-medium text-teal-700 hover:text-teal-900">
+            Email {business.email}
+          </a>
+        </div>
+      </section>
+    )}
   </div>
 </BaseLayout>

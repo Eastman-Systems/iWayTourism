@@ -122,32 +122,7 @@
       }
     ]
   },
-  "featuredTestimonials": [
-    {
-      "name": "REPLACE:Client Name",
-      "location": "Nagercoil",
-      "tripType": "Singapore & Malaysia Family Trip",
-      "quote": "Authentic testimonial about the Singapore-Malaysia package experience — mention visa handling, flight coordination from Trivandrum, and the iWay coordinator's responsiveness.",
-      "rating": 5,
-      "date": "REPLACE:2026-01"
-    },
-    {
-      "name": "REPLACE:Client Name",
-      "location": "Marthandam",
-      "tripType": "Trivandrum–Kanyakumari 3-Day Tour",
-      "quote": "Authentic testimonial about the local circuit — mention the Padmanabhapuram Palace stop, driver quality, and vehicle condition.",
-      "rating": 5,
-      "date": "REPLACE:2025-12"
-    },
-    {
-      "name": "REPLACE:Client Name",
-      "location": "Trivandrum",
-      "tripType": "Bali Honeymoon",
-      "quote": "Authentic testimonial about the honeymoon package — mention the private villa experience, itinerary flexibility, and overall value for money.",
-      "rating": 5,
-      "date": "REPLACE:2026-02"
-    }
-  ],
+  "featuredTestimonials": [],
   "ctaSection": {
     "heading": "Ready to Plan Your Next Trip?",
     "body": "Tell us where you want to go, when, and how many are travelling. Our team will build a custom itinerary and quote within 24 hours — no obligation, no spam.",

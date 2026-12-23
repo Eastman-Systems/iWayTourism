@@ -51,7 +51,7 @@
         },
         {
           "question": "Can I hire a vehicle for a one-way airport drop only?",
-          "answer": "Yes. iWay Tourism offers one-way transfers between any two points in the Kanyakumari and Trivandrum districts. The most common one-way bookings are Trivandrum Airport to Kanyakumari (95 km, ₹REPLACE:X,XXX in Innova) and Trivandrum Airport to Marthandam (75 km, ₹REPLACE:X,XXX in Innova). Return trips are priced equivalently. Contact us for exact quotes based on your route and vehicle preference."
+          "answer": "Yes. iWay Tourism offers one-way transfers between any two points in the Kanyakumari and Trivandrum districts. The most common one-way bookings are Trivandrum Airport to Kanyakumari (95 km) and Trivandrum Airport to Marthandam (75 km). Return trips are priced equivalently. Contact us for exact quotes based on your route and vehicle preference."
         }
       ]
     },
@@ -60,7 +60,7 @@
       "faqs": [
         {
           "question": "How much does it cost to rent an Innova for a day in Kanyakumari?",
-          "answer": "REPLACE:Full-day Innova Crysta rental pricing for local use in Kanyakumari district. Example structure: 'A full-day Innova Crysta rental (8 hours / 80 km local limit) in Kanyakumari district starts at ₹X,XXX. This includes the vehicle, driver, fuel within the km limit, tolls, and parking. Additional km beyond the limit is charged at ₹XX/km. Outstation and multi-day rates are quoted separately based on the itinerary.'"
+          "answer": "The rate depends on your pickup point, distance, and hours, so we quote each trip individually. A full-day Innova Crysta quote includes the vehicle, driver, fuel within the agreed km limit, tolls, and parking, and it states the per-km rate for any extra distance. Outstation and multi-day trips are quoted separately based on the itinerary. Call or WhatsApp +91 9444992806 for a quote."
         },
         {
           "question": "What is included in iWay Tourism's vehicle rental price?",
@@ -68,7 +68,7 @@
         },
         {
           "question": "Do you charge extra for early morning or late night pickups?",
-          "answer": "REPLACE:Early/late hour surcharge policy. Example: 'Airport pickups and drops between 10:00 PM and 6:00 AM carry a nominal surcharge of ₹XXX to cover the driver's additional hours. This is disclosed upfront in the quote — no surprises. Standard operating hours are 6:00 AM to 10:00 PM.'"
+          "answer": "Tell us your pickup time when you enquire. If an early-morning or late-night charge applies, it is shown in your quote before you confirm, so you know the full price upfront."
         }
       ]
     },
@@ -81,11 +81,11 @@
         },
         {
           "question": "How do I book a vehicle with iWay Tourism?",
-          "answer": "Three options: (1) Fill out the enquiry form on our Contact page — we respond within 2 hours during business hours. (2) Call us directly at Contact: +91 9444992806. (3) WhatsApp us at REPLACE:+91-XXXXXXXXXX with your travel dates, pickup location, group size, and vehicle preference. We confirm availability and send an all-inclusive quote. Booking is confirmed with an advance payment."
+          "answer": "Three options: (1) Fill out the enquiry form on our Contact page — we respond within 2 hours during business hours. (2) Call us directly at +91 9444992806. (3) WhatsApp us at +91 9444992806 with your travel dates, pickup location, group size, and vehicle preference. We confirm availability and send an all-inclusive quote. Booking is confirmed with an advance payment."
         },
         {
           "question": "Can I modify or cancel my booking after confirmation?",
-          "answer": "Yes. Modifications (date changes, vehicle changes, route adjustments) are accommodated subject to availability — contact us as early as possible. Cancellation policy: more than 48 hours before pickup receives a full refund of the advance; 24–48 hours receives REPLACE:XX% refund; less than 24 hours or no-show is non-refundable. Full details are in our Terms of Service."
+          "answer": "Yes. Modifications (date changes, vehicle changes, route adjustments) are accommodated subject to availability — contact us as early as possible. Cancellation policy: more than 48 hours before pickup receives a full refund of the advance; 24–48 hours receives a partial refund, at the percentage stated in your booking confirmation; less than 24 hours or no-show is non-refundable. Full details are in our Terms of Service."
         },
         {
           "question": "Will the driver speak English?",

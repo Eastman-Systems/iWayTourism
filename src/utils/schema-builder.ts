@@ -96,7 +96,7 @@ export function buildArticleSchema(data: {
     publisher: {
       '@type': 'Organization',
       name: 'iWay Tourism',
-      logo: { '@type': 'ImageObject', url: `${siteUrl}/images/logo.svg` },
+      logo: { '@type': 'ImageObject', url: `${siteUrl}/images/iway-tourism-logo.png` },
     },
     ...(data.datePublished && { datePublished: data.datePublished }),
     ...(data.dateModified && { dateModified: data.dateModified }),
@@ -130,7 +130,7 @@ export function buildLocalBusinessSchema(data: {
     '@context': 'https://schema.org',
     '@type': 'TravelAgency',
     name: 'iWay Tourism',
-    image: `${siteUrl}/images/logo.svg`,
+    image: `${siteUrl}/images/iway-tourism-logo.png`,
     url: siteUrl,
     telephone: data.phone,
     email: data.email,

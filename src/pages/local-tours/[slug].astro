@@ -12,6 +12,7 @@ import CrossSellCTA from '../../components/content/CrossSellCTA.astro';
 import StickyFooterCTA from '../../components/conversion/StickyFooterCTA.astro';
 import { getCollection } from 'astro:content';
 import { buildArticleSchema, buildTouristTripSchema, buildHowToSchema, buildFAQPageSchema } from '../../utils/schema-builder';
+import { getPageUrl } from '../../utils/page-url';
 import type { JsonLdSchema } from '../../utils/types';
 
 export async function getStaticPaths() {
@@ -48,17 +49,17 @@ const schemas: JsonLdSchema[] = [];
 
 if (itinerary) {
   schemas.push(buildArticleSchema({
-    pageUrl: Astro.url.href, title: data.seo.title, description: data.seo.description,
+    pageUrl: getPageUrl(Astro.url.pathname), title: data.seo.title, description: data.seo.description,
     heroImage: data.hero.image, authorName: itinerary.author.name, authorRole: itinerary.author.role,
   }));
   schemas.push(buildHowToSchema({
     title: data.hero.heading, description: data.seo.description, heroImage: data.hero.image,
-    pageUrl: Astro.url.href, totalDuration: 'P3D', days: itinerary.days,
+    pageUrl: getPageUrl(Astro.url.pathname), totalDuration: 'P3D', days: itinerary.days,
   }));
 }
 if (sightseeing) {
   schemas.push(buildArticleSchema({
-    pageUrl: Astro.url.href, title: data.seo.title, description: data.seo.description,
+    pageUrl: getPageUrl(Astro.url.pathname), title: data.seo.title, description: data.seo.description,
     heroImage: data.hero.image, authorName: sightseeing.author.name, authorRole: sightseeing.author.role,
   }));
   schemas.push(buildTouristTripSchema({
@@ -68,7 +69,7 @@ if (sightseeing) {
 }
 if (editorial) {
   schemas.push(buildArticleSchema({
-    pageUrl: Astro.url.href, title: data.seo.title, description: data.seo.description,
+    pageUrl: getPageUrl(Astro.url.pathname), title: data.seo.title, description: data.seo.description,
     heroImage: data.hero.image, authorName: editorial.author.name, authorRole: editorial.author.role,
   }));
 }

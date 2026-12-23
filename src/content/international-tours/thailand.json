@@ -1,8 +1,8 @@
 {
   "pageType": "destination",
   "seo": {
-    "title": "Thailand Tour Package from Trivandrum — Phuket, Krabi & Bangkok from ₹40,000 | iWay Tourism",
-    "description": "Book Thailand packages from Trivandrum. Bangkok temples and street food, Phuket beaches, Krabi island hopping, Pattaya nightlife. 6N/7D from ₹40,000 with flights, visa, and hotels.",
+    "title": "Thailand Tour Package from Trivandrum — 5N/6D from ₹40,000 | iWay Tourism",
+    "description": "Book Thailand packages from Trivandrum. 5N/6D Bangkok and Pattaya from ₹40,000 per person, or 6N/7D Bangkok with Phuket or Krabi from ₹55,000. Flights, visa assistance, and hotels included.",
     "ogImage": "/images/hero/thailand-og.webp"
   },
   "hero": {
@@ -26,7 +26,7 @@
   "pricingTiers": [
     {
       "name": "Bangkok + Pattaya Express — 5N/6D",
-      "duration": "5 Nights /  Days",
+      "duration": "5 Nights / 6 Days",
       "priceFrom": 40000,
       "priceTo": 50000,
       "currency": "INR",

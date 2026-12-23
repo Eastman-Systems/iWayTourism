@@ -4,15 +4,14 @@
     "legalName": "iWay Tourism",
     "tagline": "Your Gateway to the World from the Deep South of India",
     "description": "iWay Tourism is a premier travel and tour agency based in Marthandam, serving the Kanyakumari district of Tamil Nadu and the Trivandrum district of Kerala. We offer curated local tour circuits, reliable fleet rentals, and competitively priced international holiday packages with complete visa assistance and flight coordination from Trivandrum International Airport.",
-    "foundingYear": "REPLACE:YYYY",
-    "url": "https://iway-tourism.web.app",
-    "logo": "/images/logo.svg",
-    "email": "Email: info@iwaytourism.com",
-    "phone": "Contact: +91 9444992806",
-    "whatsapp": "REPLACE:+91XXXXXXXXXX"
+    "url": "https://iwaytourism.com",
+    "logo": "/images/iway-tourism-logo.png",
+    "email": "info@iwaytourism.com",
+    "phone": "+91 9444992806",
+    "whatsapp": "+91 9444992806"
   },
   "address": {
-    "streetAddress": "Opp. Jacobs Heart Speciality Hospital, Kuzhithurai Junction,",
+    "streetAddress": "Opp. Jacobs Heart Speciality Hospital, Kuzhithurai Junction",
     "addressLocality": "Marthandam",
     "addressRegion": "Tamil Nadu",
     "postalCode": "629163",
@@ -63,35 +62,35 @@
     }
   ],
   "socialLinks": {
-    "facebook": "REPLACE:https://facebook.com/iwaytourism",
-    "instagram": "REPLACE:https://instagram.com/iwaytourism",
-    "youtube": "REPLACE:https://youtube.com/@iwaytourism",
-    "google": "REPLACE:https://g.page/iwaytourism"
+    "facebook": "https://facebook.com/iwaytourism",
+    "instagram": "https://instagram.com/iwaytourism",
+    "youtube": "https://youtube.com/@iwaytourism",
+    "google": "https://g.page/iwaytourism"
   },
   "author": {
-    "name": "REPLACE:Full Name",
-    "role": "Senior Travel Consultant",
-    "description": "REPLACE:Brief bio — years of experience, specialization in South Indian and Southeast Asian travel, personal connection to the Kanyakumari–Trivandrum corridor.",
-    "image": "/images/team/REPLACE-author.webp"
+    "name": "Staalin Prakash G S",
+    "role": "Founder & Managing Director",
+    "description": "Staalin founded iWay Tourism and leads the agency from its Marthandam office. As Managing Director, Staalin oversees all three sides of the business: local tours, fleet rentals, and international holiday packages.",
+    "image": "/images/team/staalin-prakash.webp"
   },
   "schema": {
     "organization": {
       "@context": "https://schema.org",
       "@type": "TravelAgency",
       "name": "iWay Tourism",
-      "url": "REPLACE:https://iwaytourism.com",
+      "url": "https://iwaytourism.com",
       "logo": {
         "@type": "ImageObject",
-        "url": "REPLACE:https://iwaytourism.com/images/logo.svg",
-        "width": 280,
-        "height": 60
+        "url": "https://iwaytourism.com/images/iway-tourism-logo.png",
+        "width": 660,
+        "height": 400
       },
       "description": "Premier travel and tour agency based in Marthandam, serving Kanyakumari and Trivandrum districts. Local fleet rentals, curated regional tours, and international holiday packages.",
-      "telephone": "Contact: +91 9444992806",
-      "email": "Email: info@iwaytourism.com",
+      "telephone": "+91 9444992806",
+      "email": "info@iwaytourism.com",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "REPLACE:Street Address",
+        "streetAddress": "Opp. Jacobs Heart Speciality Hospital, Kuzhithurai Junction",
         "addressLocality": "Marthandam",
         "addressRegion": "Tamil Nadu",
         "postalCode": "629163",
@@ -132,25 +131,17 @@
         }
       ],
       "sameAs": [
-        "REPLACE:https://facebook.com/iwaytourism",
-        "REPLACE:https://instagram.com/iwaytourism",
-        "REPLACE:https://youtube.com/@iwaytourism",
-        "REPLACE:https://g.page/iwaytourism"
+        "https://facebook.com/iwaytourism",
+        "https://instagram.com/iwaytourism",
+        "https://youtube.com/@iwaytourism",
+        "https://g.page/iwaytourism"
       ]
     },
     "website": {
       "@context": "https://schema.org",
       "@type": "WebSite",
       "name": "iWay Tourism",
-      "url": "REPLACE:https://iwaytourism.com",
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": {
-          "@type": "EntryPoint",
-          "urlTemplate": "REPLACE:https://iwaytourism.com/search?q={search_term_string}"
-        },
-        "query-input": "required name=search_term_string"
-      }
+      "url": "https://iwaytourism.com"
     }
   },
   "defaults": {

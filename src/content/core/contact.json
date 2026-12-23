@@ -8,17 +8,17 @@
   "hero": {
     "heading": "Get in Touch with iWay Tourism",
     "subheading": "Whether you need a cab for tomorrow's airport run or a full international holiday itinerary — our team responds within 2 hours during business hours.",
-    "image": "/images/hero/contact-hero.webp",
+    "image": "/images/hero/contact-hero-compressed.webp",
     "imageAlt": "Exterior view of the iWay Tourism office in Marthandam with branded signage"
   },
   "nap": {
-    "address": "REPLACE:Shop/Building Number, Street Name",
+    "address": "Opp. Jacobs Heart Speciality Hospital, Kuzhithurai Junction",
     "addressLocality": "Marthandam",
     "addressRegion": "Tamil Nadu",
     "postalCode": "629163",
     "country": "IN",
-    "phone": "Contact: +91 9444992806",
-    "email": "Email: info@iwaytourism.com",
+    "phone": "+91 9444992806",
+    "email": "info@iwaytourism.com",
     "whatsapp": "+919444992806"
   },
   "hours": {
@@ -35,7 +35,8 @@
     ]
   },
   "mapEmbed": {
-    "src": "REPLACE:https://www.google.com/maps/embed?pb=YOUR_EMBED_URL_HERE",
+    "src": "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1s8.3151602,77.2025317!6i17",
+    "link": "https://maps.app.goo.gl/TgwNYjPhvpqaazD86",
     "title": "iWay Tourism Office Location — Marthandam, Kanyakumari District"
   },
   "team": {
@@ -45,21 +46,21 @@
       {
         "name": "Staalin Prakash G S",
         "role": "Founder & Managing Director",
-        "bio": "REPLACE:2–3 sentences about Staalin Prakash — years of experience, personal travel background, role in day-to-day operations.",
+        "bio": "Staalin founded iWay Tourism and leads the agency from its Marthandam office. As Managing Director, Staalin oversees all three sides of the business: local tours, fleet rentals, and international holiday packages.",
         "image": "/images/team/staalin-prakash.webp",
         "imageAlt": "Staalin Prakash G S, Founder of iWay Tourism"
       },
       {
         "name": "Maria Glatson G",
         "role": "Senior Travel Consultant",
-        "bio": "REPLACE:2–3 sentences about Maria Glatson — focus area, packages she specialises in, destinations personally visited.",
+        "bio": "Maria helps travellers choose a destination, plan the itinerary, and prepare for the trip. Contact Maria about international packages, visa guidance, and flights from Trivandrum (TRV).",
         "image": "/images/team/maria-glatson.webp",
         "imageAlt": "Maria Glatson G, Senior Travel Consultant at iWay Tourism"
       },
       {
         "name": "Bismi Saigh S",
         "role": "Fleet & Operations Manager",
-        "bio": "REPLACE:2–3 sentences about Bismi Saigh — fleet scheduling, driver coordination, local expertise across Kanyakumari and Trivandrum routes.",
+        "bio": "Bismi manages the iWay Tourism fleet and daily operations, from vehicle scheduling to driver assignments. That covers airport transfers, sightseeing trips, and group transport across the Kanyakumari and Trivandrum districts.",
         "image": "/images/team/bismi-saigh.webp",
         "imageAlt": "Bismi Saigh S, Fleet & Operations Manager at iWay Tourism"
       }

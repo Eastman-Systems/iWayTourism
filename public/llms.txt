@@ -1,0 +1,46 @@
+# iWay Tourism
+
+> Travel agency in Marthandam, Kanyakumari district, Tamil Nadu, India. iWay Tourism rents vehicles with drivers, runs local tours across Kanyakumari and Trivandrum, and plans international holidays with flights from Trivandrum (TRV) and visa assistance.
+
+- Address: Opp. Jacobs Heart Speciality Hospital, Kuzhithurai Junction, Marthandam, Tamil Nadu 629163
+- Phone and WhatsApp: +91 9444992806
+- Prices are starting prices per person in Indian rupees. Vehicle hire is quoted on request.
+
+## Main pages
+
+- [Home](https://iwaytourism.com/): Overview of tours, packages, and vehicles
+- [About us](https://iwaytourism.com/about-us): Company, team, and service area
+- [Vehicle hire](https://iwaytourism.com/cab-rental-fleet): Innova Crysta, Force Urbania, Tempo Travellers, and 26-seater mini bus, all with drivers
+- [Contact](https://iwaytourism.com/contact): Address, map, opening hours, and enquiry details
+- [Reviews](https://iwaytourism.com/reviews): How travellers can share a review
+- [Terms and policies](https://iwaytourism.com/terms-conditions): Booking, cancellation, refund, and privacy terms
+
+## Local tours
+
+- [Local tours](https://iwaytourism.com/local-tours): All tours in Kanyakumari and Trivandrum districts
+- [Trivandrum to Kanyakumari in 3 days](https://iwaytourism.com/local-tours/trivandrum-kanyakumari-3-days): Day-by-day itinerary with travel times
+- [Kanyakumari sightseeing](https://iwaytourism.com/local-tours/kanyakumari-sightseeing): Landmarks, opening hours, and entry fees
+- [Trivandrum heritage tour](https://iwaytourism.com/local-tours/trivandrum-heritage): Temples, museums, and palaces
+- [Temple pilgrimages](https://iwaytourism.com/local-tours/temple-pilgrimages): Temples of Kanyakumari district
+- [Hidden gems](https://iwaytourism.com/local-tours/hidden-gems): Forts, beaches, and the Mathur Aqueduct
+- [Nature trails](https://iwaytourism.com/local-tours/eco-nature-trails): Backwaters, wildlife sanctuaries, and waterfalls
+- [Food guide](https://iwaytourism.com/local-tours/cuisine-guide): Regional dishes and where to try them
+- [Local transport FAQ](https://iwaytourism.com/local-tours/faq): Airport transfers, vehicle sizes, and booking
+
+## International packages
+
+- [International packages](https://iwaytourism.com/international-tours): All destinations
+- [Singapore and Malaysia](https://iwaytourism.com/international-tours/singapore-malaysia): From ₹45,000 (4N/5D)
+- [Bali honeymoon](https://iwaytourism.com/international-tours/bali-honeymoon): From ₹35,000 (5N/6D)
+- [Dubai](https://iwaytourism.com/international-tours/dubai): From ₹40,000 (4N/5D)
+- [Thailand](https://iwaytourism.com/international-tours/thailand): From ₹40,000 (5N/6D)
+- [Vietnam](https://iwaytourism.com/international-tours/vietnam): From ₹45,000 (6N/7D)
+- [Sri Lanka](https://iwaytourism.com/international-tours/sri-lanka): From ₹20,000 (4N/5D)
+- [New destinations for 2026](https://iwaytourism.com/international-tours/trending-2026): Emerging destinations
+- [Best time to visit](https://iwaytourism.com/international-tours/best-time-to-visit): Weather and season guide by destination
+- [Visa guide](https://iwaytourism.com/international-tours/visa-guide): Visa types, costs, and documents for Indian passport holders
+- [International travel FAQ](https://iwaytourism.com/international-tours/faq): Costs, visas, payment, and booking
+
+## Tools
+
+- [Budget calculator](https://iwaytourism.com/tools/budget-calculator): Estimate the cost of an international trip

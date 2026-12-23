@@ -11,7 +11,7 @@
     "image": "/images/hero/terms-hero.webp",
     "imageAlt": "iWay Tourism office desk with travel documents and a laptop showing an itinerary"
   },
-  "lastUpdated": "REPLACE:2026-03-28",
+  "lastUpdated": "2026-12-19",
   "sections": [
     {
       "heading": "1. Scope of Services",
@@ -24,16 +24,16 @@
       "heading": "2. Booking and Confirmation",
       "content": [
         "A booking is considered confirmed only after the client has received a written confirmation (via email or WhatsApp) from iWay Tourism and has remitted the required advance payment as specified in the quotation.",
-        "Advance payment requirements vary by service type: local fleet rentals typically require REPLACE:XX% advance at the time of booking, while international holiday packages require REPLACE:XX% advance with the remaining balance due REPLACE:XX days before the departure date.",
-        "Quotations are valid for REPLACE:7 days from the date of issue unless otherwise specified. Pricing may change after the validity period due to fluctuations in flight fares, hotel rates, or currency exchange rates."
+        "Advance payment requirements vary by service type. The advance required, the remaining balance, and the date the balance is due are stated in your written quotation for both local fleet rentals and international holiday packages.",
+        "Quotations are valid for 7 days from the date of issue unless otherwise specified. Pricing may change after the validity period due to fluctuations in flight fares, hotel rates, or currency exchange rates."
       ]
     },
     {
       "heading": "3. Cancellation and Refund Policy",
       "content": [
-        "REPLACE:Cancellation policy for local fleet rentals — specify the notice period and refund percentage tiers. Example structure: 'Cancellations made more than 48 hours before the scheduled pickup receive a full refund of the advance. Cancellations within 24–48 hours receive a 50% refund. Cancellations within 24 hours or no-shows are non-refundable.'",
-        "REPLACE:Cancellation policy for international packages — specify tiers based on days before departure. Example structure: 'More than 30 days: full refund minus processing fee of ₹X,XXX. 15–30 days: 50% of package cost. Less than 15 days: non-refundable. Flight tickets are subject to airline cancellation policies and may carry separate penalties.'",
-        "All refunds are processed within REPLACE:7–14 business days to the original payment method. iWay Tourism is not liable for delays caused by banking intermediaries."
+        "For local fleet rentals, cancellations made more than 48 hours before the scheduled pickup receive a full refund of the advance. Cancellations made 24–48 hours before pickup receive a partial refund, at the percentage stated in your booking confirmation. Cancellations within 24 hours of pickup and no-shows are non-refundable.",
+        "For international packages, cancellation charges depend on how close to departure you cancel and on the terms of the airlines, hotels, and visa services already booked for you. The charges that apply to your trip are set out in your quotation before you pay the advance. Flight tickets are subject to airline cancellation policies and may carry separate penalties.",
+        "All refunds are processed within 7–14 business days to the original payment method. iWay Tourism is not liable for delays caused by banking intermediaries."
       ]
     },
     {
@@ -72,14 +72,14 @@
       "content": [
         "Personal information collected during the booking process (names, contact details, passport copies, travel preferences) is used solely for the purpose of arranging and managing your travel services.",
         "We do not sell, rent, or share client data with third parties for marketing purposes. Client information is shared only with relevant service providers (airlines, hotels, visa processing agents) as necessary to fulfil the booking.",
-        "Passport copies and sensitive documents submitted for visa processing are stored securely and deleted within REPLACE:30 days of trip completion."
+        "Passport copies and sensitive documents submitted for visa processing are stored securely and deleted within 30 days of trip completion."
       ]
     },
     {
       "heading": "9. Dispute Resolution",
       "content": [
         "Any disputes arising from services provided by iWay Tourism shall first be addressed through direct communication with our team via the contact details provided on this website.",
-        "If a resolution cannot be reached through direct communication, disputes shall be subject to the jurisdiction of the courts in REPLACE:Nagercoil/Kanyakumari District, Tamil Nadu, India."
+        "If a resolution cannot be reached through direct communication, disputes shall be subject to the jurisdiction of the courts in Nagercoil, Kanyakumari District, Tamil Nadu, India."
       ]
     },
     {

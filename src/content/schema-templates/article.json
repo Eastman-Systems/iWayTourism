@@ -30,7 +30,7 @@
       "name": "iWay Tourism",
       "logo": {
         "@type": "ImageObject",
-        "url": "{{siteUrl}}/images/logo.svg"
+        "url": "{{siteUrl}}/images/iway-tourism-logo.png"
       }
     },
     "datePublished": "{{datePublished}}",

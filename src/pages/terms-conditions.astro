@@ -4,11 +4,12 @@ import HeroSection from '../components/content/HeroSection.astro';
 import SchemaBlock from '../components/schema/SchemaBlock.astro';
 import { getEntry } from 'astro:content';
 import { buildWebPageSchema } from '../utils/schema-builder';
+import { getPageUrl } from '../utils/page-url';
 
 const entry = await getEntry('core', 'terms');
 if (!entry || entry.data.pageType !== 'terms') throw new Error('Missing content: core/terms.json');
 const { seo, hero, lastUpdated, sections } = entry.data;
-const pageSchema = buildWebPageSchema({ title: seo.title, description: seo.description, pageUrl: Astro.url.href });
+const pageSchema = buildWebPageSchema({ title: seo.title, description: seo.description, pageUrl: getPageUrl(Astro.url.pathname) });
 ---
 
 <BaseLayout seo={seo}>

@@ -1,6 +1,7 @@
 ---
 import type { SEOProps } from '../../utils/types';
 import commonData from '../../content/common.json';
+import { getPageUrl } from '../../utils/page-url';
 
 interface Props extends SEOProps {
   preloadImage?: string;
@@ -8,6 +9,7 @@ interface Props extends SEOProps {
 
 const { title, description, ogImage, canonicalUrl, noindex, preloadImage } = Astro.props;
 const siteUrl = commonData.business.url;
+const pageUrl: string = canonicalUrl ?? getPageUrl(Astro.url.pathname);
 ---
 
 <!-- Core Meta -->
@@ -19,11 +21,12 @@ const siteUrl = commonData.business.url;
 <title>{title}</title>
 <meta name="description" content={description} />
 
-{canonicalUrl && <link rel="canonical" href={canonicalUrl} />}
+{!noindex && <link rel="canonical" href={pageUrl} />}
 {noindex && <meta name="robots" content="noindex, nofollow" />}
 
 <!-- Open Graph -->
 <meta property="og:type" content="website" />
+<meta property="og:url" content={pageUrl} />
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
 {ogImage && <meta property="og:image" content={`${siteUrl}${ogImage}`} />}
@@ -33,6 +36,7 @@ const siteUrl = commonData.business.url;
 <!-- Favicons -->
 <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 <link rel="icon" href="/favicon.ico" />
+<link rel="manifest" href="/site.webmanifest" />
 
 <!-- Font Preloads (Inter subset 60KB + Outfit 44KB = 104KB total) -->
 <link rel="preload" href="/fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin />
