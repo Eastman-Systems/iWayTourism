@@ -315,6 +315,15 @@ npm run build && firebase deploy --only hosting
 | Local stop images | `public/images/local/` | JPG | original (do not resize) |
 | Destination thumbnails | `public/images/destinations/` | WebP | various |
 
+### Open job: SEO and speed fixes (2026-12-23)
+User approved: "yes, make the remaining fixes and deploy to production". Branch `content/fill-placeholders`, PR 1.
+- [ ] Bali, Dubai, Thailand, Singapore-Malaysia: prices in titles and descriptions match the page
+- [ ] Five hero photos (about, contact, fleet, reviews, budget calculator) compressed, new file names
+- [ ] Full-size staff PNGs moved from `public/images/team/` to `originals/team/` (git-ignored, only copies: never delete)
+- [ ] Structured-data logo and web manifest names fixed
+- [ ] `public/llms.txt` added
+- [ ] Checked, deployed (hosting only, account support@eastmansystems.com) and verified live
+
 ### Recent commits
 ```
 94ea5a7 feat: add local attraction WebP images for trivandrum-kanyakumari route
