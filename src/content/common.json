@@ -5,7 +5,7 @@
     "tagline": "Your Gateway to the World from the Deep South of India",
     "description": "iWay Tourism is a premier travel and tour agency based in Marthandam, serving the Kanyakumari district of Tamil Nadu and the Trivandrum district of Kerala. We offer curated local tour circuits, reliable fleet rentals, and competitively priced international holiday packages with complete visa assistance and flight coordination from Trivandrum International Airport.",
     "url": "https://iwaytourism.com",
-    "logo": "/images/logo.svg",
+    "logo": "/images/iway-tourism-logo.png",
     "email": "info@iwaytourism.com",
     "phone": "+91 9444992806",
     "whatsapp": "+91 9444992806"
@@ -81,9 +81,9 @@
       "url": "https://iwaytourism.com",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://iwaytourism.com/images/logo.svg",
-        "width": 280,
-        "height": 60
+        "url": "https://iwaytourism.com/images/iway-tourism-logo.png",
+        "width": 660,
+        "height": 400
       },
       "description": "Premier travel and tour agency based in Marthandam, serving Kanyakumari and Trivandrum districts. Local fleet rentals, curated regional tours, and international holiday packages.",
       "telephone": "+91 9444992806",

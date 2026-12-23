@@ -29,6 +29,7 @@ pnpm-debug.log*
 
 # Original high-res PNG source photos (store in Google Drive, not git)
 public/images/team/*.png
+originals/
 
 # jetbrains setting folder
 .idea/

@@ -317,11 +317,11 @@ npm run build && firebase deploy --only hosting
 
 ### Open job: SEO and speed fixes (2026-12-23)
 User approved: "yes, make the remaining fixes and deploy to production". Branch `content/fill-placeholders`, PR 1.
-- [ ] Bali, Dubai, Thailand, Singapore-Malaysia: prices in titles and descriptions match the page
-- [ ] Five hero photos (about, contact, fleet, reviews, budget calculator) compressed, new file names
-- [ ] Full-size staff PNGs moved from `public/images/team/` to `originals/team/` (git-ignored, only copies: never delete)
-- [ ] Structured-data logo and web manifest names fixed
-- [ ] `public/llms.txt` added
+- [x] Bali, Dubai, Thailand, Singapore-Malaysia: prices in titles and descriptions match the page
+- [x] Five hero photos (about, contact, fleet, reviews, budget calculator) compressed, new file names
+- [x] Full-size staff PNGs moved from `public/images/team/` to `originals/team/` (git-ignored, only copies: never delete)
+- [x] Structured-data logo and web manifest names fixed
+- [x] `public/llms.txt` added
 - [ ] Checked, deployed (hosting only, account support@eastmansystems.com) and verified live
 
 ### Recent commits
