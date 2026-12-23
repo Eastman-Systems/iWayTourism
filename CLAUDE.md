@@ -251,7 +251,7 @@ firebase functions:config:set gmail.user="address@gmail.com" gmail.password="app
 | Remote | `git@github.com:Eastman-Systems/iWayTourism.git` |
 | Branch | `main` |
 | Local path | `/Users/unkn0wn/workspace/source_codes/2026/iWay/iway-tourism` |
-| Live URL | `https://iway-tourism.web.app` |
+| Live URL | `https://iwaytourism.com` (main address; `https://iway-tourism.web.app` serves the same pages) |
 | Firebase project ID | `iway-tourism` |
 | Dev server | `npm run dev -- --port 4399` (port 4321 occupied by another project) |
 | SSH key for GitHub | `~/.ssh/eastman-github` (ED25519, no passphrase) |

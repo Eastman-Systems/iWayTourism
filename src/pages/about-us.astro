@@ -5,6 +5,7 @@ import SchemaBlock from '../components/schema/SchemaBlock.astro';
 import TeamMemberCard from '../components/content/TeamMemberCard.astro';
 import { getEntry } from 'astro:content';
 import { buildArticleSchema } from '../utils/schema-builder';
+import { getPageUrl } from '../utils/page-url';
 import commonData from '../content/common.json';
 
 const entry = await getEntry('core', 'about-us');
@@ -12,7 +13,7 @@ if (!entry || entry.data.pageType !== 'about') throw new Error('Missing content:
 const { seo, hero, story, serviceArea, team, values } = entry.data;
 
 const articleSchema = buildArticleSchema({
-  pageUrl: Astro.url.href,
+  pageUrl: getPageUrl(Astro.url.pathname),
   title: seo.title,
   description: seo.description,
   heroImage: hero.image,

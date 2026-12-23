@@ -10,6 +10,7 @@ import HighlightsList from '../../components/content/HighlightsList.astro';
 import StickyFooterCTA from '../../components/conversion/StickyFooterCTA.astro';
 import { getCollection } from 'astro:content';
 import { buildArticleSchema, buildProductOfferSchema, buildFAQPageSchema } from '../../utils/schema-builder';
+import { getPageUrl } from '../../utils/page-url';
 import type { JsonLdSchema } from '../../utils/types';
 
 export async function getStaticPaths() {
@@ -39,16 +40,16 @@ const schemas: JsonLdSchema[] = [];
 if (destination) {
   schemas.push(buildProductOfferSchema({
     name: data.hero.heading, description: data.seo.description, heroImage: data.hero.image,
-    pageUrl: Astro.url.href, tiers: destination.pricingTiers,
+    pageUrl: getPageUrl(Astro.url.pathname), tiers: destination.pricingTiers,
   }));
   schemas.push(buildArticleSchema({
-    pageUrl: Astro.url.href, title: data.seo.title, description: data.seo.description,
+    pageUrl: getPageUrl(Astro.url.pathname), title: data.seo.title, description: data.seo.description,
     heroImage: data.hero.image, authorName: destination.author.name, authorRole: destination.author.role,
   }));
 }
 if (editorial) {
   schemas.push(buildArticleSchema({
-    pageUrl: Astro.url.href, title: data.seo.title, description: data.seo.description,
+    pageUrl: getPageUrl(Astro.url.pathname), title: data.seo.title, description: data.seo.description,
     heroImage: data.hero.image, authorName: editorial.author.name, authorRole: editorial.author.role,
   }));
 }
