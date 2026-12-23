@@ -315,14 +315,15 @@ npm run build && firebase deploy --only hosting
 | Local stop images | `public/images/local/` | JPG | original (do not resize) |
 | Destination thumbnails | `public/images/destinations/` | WebP | various |
 
-### Open job: SEO and speed fixes (2026-12-23)
+### Finished job: SEO and speed fixes (2026-12-23)
 User approved: "yes, make the remaining fixes and deploy to production". Branch `content/fill-placeholders`, PR 1.
 - [x] Bali, Dubai, Thailand, Singapore-Malaysia: prices in titles and descriptions match the page
 - [x] Five hero photos (about, contact, fleet, reviews, budget calculator) compressed, new file names
 - [x] Full-size staff PNGs moved from `public/images/team/` to `originals/team/` (git-ignored, only copies: never delete)
 - [x] Structured-data logo and web manifest names fixed
 - [x] `public/llms.txt` added
-- [ ] Checked, deployed (hosting only, account support@eastmansystems.com) and verified live
+- [x] Checked, deployed (hosting only, account support@eastmansystems.com) and verified live from f52b86d
+- Left over: CI Lighthouse still fails narrowly on LCP (contact 2.6s, about 3.2s, fleet 3.4s; limit 2.5s) and on the 404 page (accessibility 0.93, performance 0.85). YouTube and Google links are dead; the client must supply them.
 
 ### Recent commits
 ```
